@@ -1,0 +1,478 @@
+<!DOCTYPE html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>MeetUp Café & Bar · Puerto Princesa | Café by day, bar by night, across from the airport</title>
+<meta name="description" content="MeetUp Café & Bar in Mercado de San Miguel, right across from Puerto Princesa International Airport. Artisanal coffee, generous Filipino, American and Italian plates, and cocktails until 1:30 AM.">
+<meta name="theme-color" content="#0B110E">
+<link rel="canonical" href="https://lendezstudio.github.io/MeetUp-Caf-Bar/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="MeetUp Café & Bar">
+<meta property="og:title" content="MeetUp Café & Bar · Meet up. Slow down.">
+<meta property="og:description" content="Café by day, bar by night, steps from Puerto Princesa airport. Open daily until 1:30 AM.">
+<meta property="og:image" content="https://lendezstudio.github.io/MeetUp-Caf-Bar/assets/img/og-image.jpg">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta property="og:url" content="https://lendezstudio.github.io/MeetUp-Caf-Bar/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" href="favicon.png">
+<link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Manrope:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Manrope:wght@400;500;600&display=swap">
+<link rel="preload" as="image" href="assets/img/hero-day-1600.webp" imagesrcset="assets/img/hero-day-portrait.webp?v=2 900w, assets/img/hero-day-1600.webp 1600w, assets/img/hero-day-2400.webp 2400w" imagesizes="100vw">
+<link rel="stylesheet" href="css/style.css">
+<script>document.documentElement.classList.replace('no-js','js');</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": ["CafeOrCoffeeShop", "BarOrPub"],
+  "@id": "https://lendezstudio.github.io/MeetUp-Caf-Bar/#business",
+  "name": "MeetUp Café & Bar",
+  "alternateName": "MU Café & Bar",
+  "description": "Café by day, bar by night across from Puerto Princesa International Airport. Artisanal coffee, Filipino, American and Italian fusion food, cocktails and live acoustic nights.",
+  "url": "https://lendezstudio.github.io/MeetUp-Caf-Bar/",
+  "image": ["https://lendezstudio.github.io/MeetUp-Caf-Bar/assets/img/og-image.jpg"],
+  "logo": "https://lendezstudio.github.io/MeetUp-Caf-Bar/assets/img/logo-gold.png",
+  "telephone": "+63 927 634 5487",
+  "priceRange": "₱₱",
+  "servesCuisine": ["Filipino", "American", "Italian", "Coffee", "Cocktails"],
+  "acceptsReservations": "True",
+  "paymentAccepted": "Cash, Credit Card, Debit Card",
+  "currenciesAccepted": "PHP",
+  "hasMenu": "https://lendezstudio.github.io/MeetUp-Caf-Bar/menu.html",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Mercado de San Miguel, North National Road, Brgy. San Miguel",
+    "addressLocality": "Puerto Princesa City",
+    "addressRegion": "Palawan",
+    "postalCode": "5300",
+    "addressCountry": "PH"
+  },
+  "geo": { "@type": "GeoCoordinates", "latitude": 9.7477012, "longitude": 118.747356 },
+  "hasMap": "https://www.google.com/maps/search/?api=1&query=MeetUp%20Cafe%20and%20Bar%20Puerto%20Princesa",
+  "openingHoursSpecification": [{
+    "@type": "OpeningHoursSpecification",
+    "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"],
+    "opens": "08:00", "closes": "01:30"
+  }],
+  "amenityFeature": [
+    {"@type":"LocationFeatureSpecification","name":"Free Wi-Fi","value":true},
+    {"@type":"LocationFeatureSpecification","name":"Free parking","value":true},
+    {"@type":"LocationFeatureSpecification","name":"Outdoor seating","value":true},
+    {"@type":"LocationFeatureSpecification","name":"Wheelchair accessible","value":true}
+  ],
+  "sameAs": ["https://www.facebook.com/MUCafeAndBar/"]
+}
+</script>
+<script defer src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js"></script>
+<script defer src="js/main.js"></script>
+</head>
+<body data-mode="cafe">
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-chev" viewBox="0 0 24 24"><path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="1.6"/></symbol>
+  <symbol id="i-chev-l" viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7" fill="none" stroke="currentColor" stroke-width="1.6"/></symbol>
+  <symbol id="i-phone" viewBox="0 0 24 24"><path d="M6.6 3.5l2.6.4 1.3 4-1.9 1.6a12 12 0 006 6l1.6-1.9 4 1.3.4 2.6c.1.8-.5 1.5-1.3 1.6C10.5 19.4 4.6 13.5 4.9 4.8c0-.8.8-1.4 1.7-1.3z" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></symbol>
+  <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0119 9.5C19 14.8 12 21 12 21z" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="12" cy="9.5" r="2.4" fill="none" stroke="currentColor" stroke-width="1.5"/></symbol>
+  <symbol id="i-menu" viewBox="0 0 24 24"><path d="M5 4h14v16H5zM8.5 8.5h7M8.5 12h7M8.5 15.5h4.5" fill="none" stroke="currentColor" stroke-width="1.5"/></symbol>
+  <symbol id="i-msg" viewBox="0 0 24 24"><path d="M12 3.5c-4.9 0-8.5 3.5-8.5 8 0 2.4 1 4.4 2.7 5.9V21l3.2-1.8c.8.2 1.7.3 2.6.3 4.9 0 8.5-3.5 8.5-8s-3.6-8-8.5-8z" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/><path d="M7.5 13.5l3-3 2.3 2 3.7-3" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></symbol>
+  <symbol id="i-fb" viewBox="0 0 24 24"><path d="M14 8.5h2.5V5H14c-2.2 0-3.5 1.5-3.5 3.6V11H8v3.4h2.5V21H14v-6.6h2.4l.5-3.4H14V9.2c0-.4.3-.7.7-.7z" fill="currentColor"/></symbol>
+</svg>
+
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="header" id="top">
+  <div class="header__inner">
+    <a class="brand" href="./" aria-label="MeetUp Café & Bar, home">
+      <img src="assets/img/crest-gold.webp" width="40" height="40" alt="">
+      <span class="brand__word"><b>MEETUP</b><small>Café &amp; Bar</small></span>
+    </a>
+    <nav class="nav" aria-label="Main">
+      <a href="menu.html">Menu</a>
+      <a href="#cafe">The Café</a>
+      <a href="#bar">The Bar</a>
+      <a href="#visit">Visit</a>
+    </nav>
+    <div class="header__actions">
+      <div class="mode" role="group" aria-label="Show the café or the bar">
+        <span class="mode__pill" aria-hidden="true"></span>
+        <button type="button" data-set-mode="cafe" aria-pressed="true">Café</button>
+        <button type="button" data-set-mode="bar" aria-pressed="false">Bar</button>
+      </div>
+      <a class="btn btn--outline" href="menu.html">View Menu</a>
+      <a class="icon-btn" href="tel:+639276345487" aria-label="Call MeetUp: 0927 634 5487"><svg aria-hidden="true"><use href="#i-phone"/></svg></a>
+      <button class="burger" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="drawer"><span></span></button>
+    </div>
+  </div>
+</header>
+
+<div class="drawer" id="drawer" aria-hidden="true">
+  <a href="menu.html">Menu</a>
+  <a href="#cafe">The Café</a>
+  <a href="#bar">The Bar</a>
+  <a href="#space">The Space</a>
+  <a href="#visit">Visit</a>
+  <small>Mercado de San Miguel, across from PPS Airport · 0927 634 5487</small>
+</div>
+
+<main id="main">
+
+<!-- ============ HERO ============ -->
+<section class="hero" aria-label="Welcome" aria-roledescription="carousel">
+  <div class="hero__slide is-active" data-slide="cafe" aria-roledescription="slide" aria-label="The café">
+    <div class="hero__bg" data-depth="0.6">
+      <picture>
+        <source media="(max-width: 767px)" srcset="assets/img/hero-day-portrait.webp?v=2">
+        <img src="assets/img/hero-day-1600.webp" srcset="assets/img/hero-day-960.webp 960w, assets/img/hero-day-1600.webp 1600w, assets/img/hero-day-2400.webp 2400w" sizes="100vw" width="2400" height="1350" alt="A latte with leaf latte art in a black cup at MeetUp Café & Bar" fetchpriority="high">
+      </picture>
+    </div>
+    <div class="hero__shade"></div>
+    <div class="hero__content">
+      <p class="eyebrow">The Café · From 8 AM</p>
+      <h1 class="display"><span><i>Meet Up.</i></span><span><i>Slow</i></span><span><i>Down.</i></span></h1>
+      <p class="lede">Slow coffee, generous plates and room to talk, right across the road from Puerto Princesa International Airport. The first stop when you land, and the last one before you fly.</p>
+      <a class="btn btn--outline" href="menu.html">Explore the Menu <svg aria-hidden="true"><use href="#i-chev"/></svg></a>
+    </div>
+  </div>
+  <div class="hero__slide" data-slide="bar" aria-roledescription="slide" aria-label="The bar">
+    <div class="hero__bg" data-depth="0.6">
+      <picture>
+        <source media="(max-width: 767px)" srcset="assets/img/hero-night-portrait.webp?v=3">
+        <img src="assets/img/hero-night-1600.webp" srcset="assets/img/hero-night-960.webp 960w, assets/img/hero-night-1600.webp 1600w, assets/img/hero-night-2400.webp 2400w" sizes="100vw" width="2400" height="1350" alt="A salt-rimmed margarita with fresh lime at the MeetUp bar" loading="lazy">
+      </picture>
+    </div>
+    <div class="hero__shade"></div>
+    <div class="hero__content">
+      <p class="eyebrow">The Bar · Until 1:30 AM</p>
+      <h2 class="display"><span><i>Stay for</i></span><span><i>One</i></span><span><i>More.</i></span></h2>
+      <p class="lede">When the lights go amber, the counter turns to cocktails, cold beer and live acoustic sets, and the kitchen keeps cooking past midnight.</p>
+      <a class="btn btn--outline" href="menu.html#bar">See the Bar <svg aria-hidden="true"><use href="#i-chev"/></svg></a>
+    </div>
+  </div>
+  <canvas class="hero__fx" aria-hidden="true"></canvas>
+  <div class="hero__meta">
+    <p class="hero__status" aria-live="polite"><i></i><span>Open daily · 8 AM – 1:30 AM</span></p>
+    <span class="scroll-cue" aria-hidden="true">Scroll</span>
+    <div class="hero__pager">
+      <span class="hero__count"><b>01</b> / 02</span>
+      <button type="button" data-hero="prev" aria-label="Previous slide"><svg aria-hidden="true"><use href="#i-chev-l"/></svg></button>
+      <button type="button" data-hero="next" aria-label="Next slide"><svg aria-hidden="true"><use href="#i-chev"/></svg></button>
+    </div>
+  </div>
+</section>
+
+<div class="facts" aria-label="At a glance">
+  <div class="facts__track" aria-hidden="true">
+    <span>Across from PPS Airport</span><span>Open daily 8 AM – 1:30 AM</span><span>Filipino · American · Italian</span><span>Handcrafted espresso</span><span>Live acoustic nights</span><span>Free Wi-Fi &amp; parking</span><span>4.5★ on Google</span>
+    <span>Across from PPS Airport</span><span>Open daily 8 AM – 1:30 AM</span><span>Filipino · American · Italian</span><span>Handcrafted espresso</span><span>Live acoustic nights</span><span>Free Wi-Fi &amp; parking</span><span>4.5★ on Google</span>
+  </div>
+  <p class="sr-only">Across from Puerto Princesa Airport. Open daily 8 AM to 1:30 AM. Filipino, American and Italian food. Free Wi-Fi and parking. Rated 4.5 on Google.</p>
+</div>
+
+<!-- ============ SPLIT SLIDER: THE CAFÉ ============ -->
+<section class="split" id="cafe" aria-label="The café" aria-roledescription="carousel">
+  <div class="split__slides">
+    <article class="split__slide is-active" aria-roledescription="slide" aria-label="1 of 3">
+      <div class="split__text">
+        <p class="eyebrow">01 — The Café</p>
+        <h2 class="h2">An urban<br><em>oasis</em> for<br>slow coffee</h2>
+        <p class="lede">Walnut tables, a wall of tropical leaves and espresso pulled to order. Bring a laptop, a long-overdue friend, or nothing at all. Nobody is rushing you out.</p>
+        <a class="btn btn--gold" href="menu.html#coffee">Learn More <svg aria-hidden="true"><use href="#i-chev"/></svg></a>
+      </div>
+      <div class="split__media split__media--ivory">
+        <canvas class="split__fx" data-fx="beans" aria-hidden="true"></canvas>
+        <div class="split__arch"><img src="assets/img/coffee-and-cake-640.webp" srcset="assets/img/coffee-and-cake-640.webp 640w, assets/img/coffee-and-cake-1200.webp 1200w" sizes="(min-width:900px) 420px, 62vw" width="1200" height="1200" loading="lazy" alt="A latte and a slice of cheesecake beside a laptop on a walnut table"></div>
+        <span class="split__caption">MeetUp photo</span>
+      </div>
+    </article>
+    <article class="split__slide" aria-roledescription="slide" aria-label="2 of 3">
+      <div class="split__text">
+        <p class="eyebrow">02 — The Pour</p>
+        <h2 class="h2">Every cup,<br><em>by hand</em></h2>
+        <p class="lede">From a ₱130 Americano to the Spanish latte regulars order on repeat and the no-coffee Campfire vanilla. Hot, iced or ice-blended, with smoothies made from real fruit.</p>
+        <a class="btn btn--gold" href="menu.html#coffee">Learn More <svg aria-hidden="true"><use href="#i-chev"/></svg></a>
+      </div>
+      <div class="split__media">
+        <video muted loop playsinline preload="none" poster="assets/video/pour.webp" data-src="assets/video/pour.mp4" aria-label="Slow-motion coffee pouring into a dark cup over roasted beans"></video>
+        <span class="split__caption">Stock footage · Pexels</span>
+      </div>
+    </article>
+    <article class="split__slide" aria-roledescription="slide" aria-label="3 of 3">
+      <div class="split__text">
+        <p class="eyebrow">03 — Morning Plates</p>
+        <h2 class="h2">Breakfast,<br><em>done right</em></h2>
+        <p class="lede">Tapa, longganisa and tocino with garlic-basil rice, spiced vinegar and caramelised plantain. Or waffles, French toast and a pesto omelette. Served daily from 8:30 to 11 AM.</p>
+        <a class="btn btn--gold" href="menu.html#breakfast">Learn More <svg aria-hidden="true"><use href="#i-chev"/></svg></a>
+      </div>
+      <div class="split__media">
+        <img src="assets/img/breakfast-tapa-640.webp" srcset="assets/img/breakfast-tapa-640.webp 640w, assets/img/breakfast-tapa-1200.webp 1200w, assets/img/breakfast-tapa-1800.webp 1800w" sizes="(min-width:900px) 50vw, 100vw" width="1800" height="2249" loading="lazy" alt="Beef tapa breakfast with fried eggs, garlic rice and a latte on a sunlit wooden table">
+        <span class="split__caption">MeetUp photo</span>
+      </div>
+    </article>
+  </div>
+  <div class="split__nav">
+    <button type="button" data-split="prev" aria-label="Previous slide"><svg aria-hidden="true"><use href="#i-chev-l"/></svg></button>
+    <button type="button" data-split="next" aria-label="Next slide"><svg aria-hidden="true"><use href="#i-chev"/></svg></button>
+    <span class="split__count" aria-live="polite"><b>01</b> / 03</span>
+  </div>
+</section>
+
+<!-- ============ SIGNATURES ============ -->
+<section class="section sigs" id="signatures" aria-labelledby="sigs-title">
+  <div class="section__head section__head--center" data-reveal>
+    <p class="eyebrow eyebrow--center">House Specialties</p>
+    <h2 class="h2" id="sigs-title">Signatures, <em>plated</em></h2>
+    <p class="lede">Big portions are the house rule. These are the dishes guests come back for, photographed by the kitchen itself.</p>
+  </div>
+  <div class="sigs__set">
+    <ul class="sigs__track" role="list" tabindex="0" aria-label="Signature dishes, scroll sideways">
+      <li class="sig" style="--tilt:-6deg;animation-delay:-1s"><div class="sig__stage" style="animation-delay:-1s"><img src="assets/cut/lechon-belly-platter.webp" width="900" height="599" loading="lazy" alt="Signature lechon belly sliced on a wooden board with three dipping sauces"></div><span class="sig__tag">Best seller</span><h3>Signature Lechon Belly</h3><p>Slow-cooked, then fried until the skin shatters. Served with bagoong rice.</p><span class="price">₱645 · ₱1,165 family</span></li>
+      <li class="sig" style="--tilt:4deg"><div class="sig__stage" style="animation-delay:-3s"><img src="assets/cut/back-ribs.webp" width="900" height="831" loading="lazy" alt="Glazed pork back ribs on a board with lettuce and chips"></div><h3>Signature Back Ribs</h3><p>House dry rub, slow-cooked until the meat falls off the bone.</p><span class="price">₱635 · ₱1,150 family</span></li>
+      <li class="sig" style="--tilt:-3deg"><div class="sig__stage" style="animation-delay:-2s"><img src="assets/cut/sisig.webp" width="900" height="489" loading="lazy" alt="Pork belly sisig topped with an egg on a sizzling plate"></div><h3>Pork Belly Sisig</h3><p>Tangy, savoury and still sizzling when it lands, egg on top.</p><span class="price">₱475</span></li>
+      <li class="sig" style="--tilt:5deg"><div class="sig__stage" style="animation-delay:-4s"><img src="assets/cut/kare-kare.webp" width="900" height="612" loading="lazy" alt="Kare-kare with crispy pork knuckle in peanut sauce with vegetables"></div><h3>Kare-kare</h3><p>Pork knuckle or ox tail in a rich peanut sauce, with bagoong on the side.</p><span class="price">₱825</span></li>
+      <li class="sig" style="--tilt:-5deg"><div class="sig__stage" style="animation-delay:-2.5s"><img src="assets/cut/spicy-chicken-burger.webp" width="732" height="873" loading="lazy" alt="Spicy crispy chicken fillet burger with melted cheddar"></div><span class="sig__tag">Guest favourite</span><h3>Spicy Chicken Fillet</h3><p>Crispy spiced chicken, cheddar and special sauce, with fries.</p><span class="price">₱385</span></li>
+      <li class="sig" style="--tilt:3deg"><div class="sig__stage" style="animation-delay:-5s"><img src="assets/cut/alfredo.webp" width="900" height="900" loading="lazy" alt="Grilled chicken alfredo pasta with garlic bread on a black plate"></div><h3>Grilled Chicken Alfredo</h3><p>Velvety alfredo, grilled chicken and a side of garlic bread.</p><span class="price">₱545</span></li>
+      <li class="sig" style="--tilt:-4deg"><div class="sig__stage" style="animation-delay:-1.5s"><img src="assets/cut/peri-peri-chicken.webp" width="900" height="828" loading="lazy" alt="Peri peri chicken leg with yellow rice, corn and sauce"></div><h3>Peri Peri Chicken</h3><p>Grilled, smoky and as hot as you dare.</p><span class="price">₱465</span></li>
+      <li class="sig" style="--tilt:6deg"><div class="sig__stage" style="animation-delay:-3.5s"><img src="assets/cut/flatbread-truffle.webp" width="900" height="609" loading="lazy" alt="Truffle mushroom flat bread"></div><h3>Truffle Mushroom Flat Bread</h3><p>Earthy mushrooms and a whisper of truffle on a crisp base.</p><span class="price">₱575</span></li>
+    </ul>
+  </div>
+  <div class="sigs__controls">
+    <button type="button" data-sig="prev" aria-label="Previous dish"><svg aria-hidden="true"><use href="#i-chev-l"/></svg></button>
+    <div class="dots" role="group" aria-label="Choose a dish"></div>
+    <button type="button" data-sig="next" aria-label="Next dish"><svg aria-hidden="true"><use href="#i-chev"/></svg></button>
+  </div>
+</section>
+
+<!-- ============ NOW SERVING (follows Café · Bar toggle) ============ -->
+<section class="section section--forest" id="now" aria-labelledby="now-title">
+  <div class="now">
+    <div class="now__photo" data-reveal>
+      <img data-for="cafe" src="assets/img/breakfast-omelette-640.webp" srcset="assets/img/breakfast-omelette-640.webp 640w, assets/img/breakfast-omelette-1200.webp 1200w" sizes="(min-width:900px) 40vw, 90vw" width="1200" height="1499" loading="lazy" alt="Pesto omelette with toast and an iced coffee on a wooden table">
+      <img data-for="bar" hidden src="assets/img/lamp-night-640.webp" srcset="assets/img/lamp-night-640.webp 640w, assets/img/lamp-night-1200.webp 1200w" sizes="(min-width:900px) 40vw, 90vw" width="1200" height="1200" loading="lazy" alt="A glowing brass table lamp and a potted plant on a dark table at night">
+    </div>
+    <div>
+      <div class="now__panel" data-for="cafe">
+        <p class="eyebrow">Café menu · Today</p>
+        <h2 class="h2" id="now-title">What to <em>order</em> first</h2>
+        <p class="lede">Our picks for a first visit, straight from the house menu.</p>
+        <ul class="now__list">
+          <li><b>Spanish Latte</b><span>₱195</span><small>Sweet, creamy and the house favourite. Hot or iced.</small></li>
+          <li><b>Campfire Vanilla</b><span>₱190 – ₱210</span><small>No-coffee comfort, hot or ice-blended.</small></li>
+          <li><b>Taggy's Fave Smoothie</b><span>₱250</span><small>Mixed berries, banana and yoghurt. Made from real fruit.</small></li>
+          <li><b>Tapa &amp; Eggs</b><span>₱360</span><small>Breakfast 8:30–11 AM, with garlic-basil rice and plantain.</small></li>
+          <li><b>Waffle &amp; Bacon</b><span>₱335</span><small>Sweet, salty, and gone in minutes.</small></li>
+        </ul>
+        <p style="margin-top:30px"><a class="btn btn--ghost" href="menu.html#coffee">Full café menu</a></p>
+      </div>
+      <div class="now__panel" data-for="bar" hidden>
+        <p class="eyebrow">Bar menu · Tonight</p>
+        <h2 class="h2">What to <em>order</em> tonight</h2>
+        <p class="lede">Cocktails, cold bottles and plates built for sharing until 1:30 AM.</p>
+        <ul class="now__list">
+          <li><b>Palawan Sling</b><span>Ask us</span><small>The house signature, only at MeetUp.</small></li>
+          <li><b>Classic or Frozen Margarita</b><span>Ask us</span><small>Salt rim, fresh lime. Watch for bottomless-cocktail nights.</small></li>
+          <li><b>Buffalo Wings</b><span>₱425</span><small>Cayenne heat, made for cold beer.</small></li>
+          <li><b>Pork Belly Sisig</b><span>₱475</span><small>Still sizzling when it lands.</small></li>
+          <li><b>Cheesy Bacon Fries</b><span>₱335</span><small>The table always orders a second round.</small></li>
+        </ul>
+        <p style="margin-top:30px"><a class="btn btn--ghost" href="menu.html#bar">Full bar menu</a></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FUSION KITCHEN ============ -->
+<section class="fusion" id="kitchen" aria-labelledby="fusion-title">
+  <video class="fusion__video" muted loop playsinline preload="none" poster="assets/video/beans.webp" data-src="assets/video/beans.mp4" aria-hidden="true"></video>
+  <div class="fusion__box" aria-hidden="true">
+    <div class="fusion__ing" style="--w:clamp(110px,16vw,220px);--x:-34vw;--y:-22vh;--r:-18deg"><img src="assets/cut/ing-lettuce.webp" alt="" loading="lazy" width="469" height="520"></div>
+    <div class="fusion__ing" style="--w:clamp(70px,8vw,120px);--x:30vw;--y:-28vh;--r:22deg"><img src="assets/cut/ing-tomatoes.webp" alt="" loading="lazy" width="220" height="520"></div>
+    <div class="fusion__ing" style="--w:clamp(130px,16vw,230px);--x:34vw;--y:20vh;--r:-10deg"><img src="assets/cut/ing-spoons.webp" alt="" loading="lazy" width="520" height="304"></div>
+    <div class="fusion__ing" style="--w:clamp(120px,15vw,220px);--x:-32vw;--y:24vh;--r:14deg"><img src="assets/cut/ing-herbs.webp" alt="" loading="lazy" width="520" height="361"></div>
+    <div class="fusion__ing" style="--w:clamp(110px,13vw,190px);--x:-6vw;--y:-34vh;--r:8deg"><img src="assets/cut/ing-cheese.webp" alt="" loading="lazy" width="520" height="276"></div>
+    <div class="fusion__ing" style="--w:clamp(120px,15vw,210px);--x:10vw;--y:33vh;--r:-16deg"><img src="assets/cut/ing-pasta.webp" alt="" loading="lazy" width="520" height="398"></div>
+    <div class="fusion__ing" style="--w:clamp(100px,12vw,180px);--x:-16vw;--y:36vh;--r:6deg"><img src="assets/cut/ing-spices.webp" alt="" loading="lazy" width="520" height="263"></div>
+    <div class="fusion__ing" style="--w:clamp(100px,12vw,180px);--x:24vw;--y:8vh;--r:28deg"><img src="assets/cut/ing-fries.webp" alt="" loading="lazy" width="520" height="302"></div>
+  </div>
+  <div class="fusion__title">
+    <h2 class="display" id="fusion-title">Fusion<br>Kitchen</h2>
+    <p>Filipino · American · Italian</p>
+  </div>
+</section>
+
+<section class="table" aria-label="Three kitchens, one table">
+  <div class="table__bg" data-parallax="-12"><img src="assets/img/interior-long-table-1200.webp" srcset="assets/img/interior-long-table-640.webp 640w, assets/img/interior-long-table-1200.webp 1200w, assets/img/interior-long-table-1800.webp 1800w" sizes="100vw" width="1800" height="1800" loading="lazy" alt="Long walnut dining table with leather banquette and a wall of tropical plants"></div>
+  <div class="table__inner" data-reveal>
+    <p class="eyebrow eyebrow--center">One table, three kitchens</p>
+    <h2 class="display" style="font-size:clamp(40px,7vw,100px)">Fusion<br>Kitchen</h2>
+    <p class="lede">Order the way you'd eat at home: a little of everything, passed around. Portions are generous, so bring someone to share with.</p>
+    <div class="trio">
+      <div><h3>Filipino</h3><p>Lechon belly, kare-kare, beef bulalo, sisig and sizzling sinigang ribs.</p></div>
+      <div><h3>American</h3><p>Back ribs, burgers, buffalo wings, nachos and waffles with bacon.</p></div>
+      <div><h3>Italian</h3><p>Chicken alfredo, al pesto, seafood pasta and truffle flat bread.</p></div>
+    </div>
+    <a class="btn btn--gold" href="menu.html">See the Full Menu <svg aria-hidden="true"><use href="#i-chev"/></svg></a>
+  </div>
+</section>
+
+<!-- ============ THE SPACE ============ -->
+<section class="section" id="space" aria-labelledby="space-title">
+  <div class="section__head" data-reveal>
+    <p class="eyebrow">The Space</p>
+    <h2 class="h2" id="space-title">Room to <em>linger</em></h2>
+    <p class="lede">Leather banquettes, walnut tables and a living wall of heliconia. Spacious enough for a team dinner, quiet enough for a laptop, with a private room for meetings and celebrations.</p>
+  </div>
+  <div class="space__grid">
+    <figure data-reveal><img src="assets/img/interior-long-table-640.webp" srcset="assets/img/interior-long-table-640.webp 640w, assets/img/interior-long-table-1200.webp 1200w" sizes="(min-width:900px) 32vw, 50vw" width="1200" height="1200" loading="lazy" alt="Main dining room with a long table and leather banquette"><figcaption>Main dining room</figcaption></figure>
+    <figure data-reveal><img src="assets/img/lamp-night-640.webp" srcset="assets/img/lamp-night-640.webp 640w, assets/img/lamp-night-1200.webp 1200w" sizes="(min-width:900px) 32vw, 50vw" width="1200" height="1200" loading="lazy" alt="Brass table lamp glowing at night"><figcaption>After dark</figcaption></figure>
+    <figure data-reveal><img src="assets/img/exterior-sign-640.webp" srcset="assets/img/exterior-sign-640.webp 640w, assets/img/exterior-sign-1200.webp 1200w" sizes="(min-width:900px) 32vw, 50vw" width="1200" height="862" loading="lazy" alt="Illuminated round MeetUp Café & Bar sign at night"><figcaption>Find the glowing sign</figcaption></figure>
+    <figure data-reveal><img src="assets/img/interior-buffet-640.webp" srcset="assets/img/interior-buffet-640.webp 640w, assets/img/interior-buffet-1200.webp 1200w" sizes="(min-width:900px) 32vw, 50vw" width="1200" height="989" loading="lazy" alt="Buffet set-up with brass chafing dishes in front of a plant wall"><figcaption>Catered events</figcaption></figure>
+    <figure data-reveal><img src="assets/img/private-room-640.webp" srcset="assets/img/private-room-640.webp 640w, assets/img/private-room-1200.webp 1200w" sizes="(min-width:900px) 32vw, 50vw" width="1200" height="2326" loading="lazy" alt="Private dining room with banquette seating and wooden tables"><figcaption>Private room</figcaption></figure>
+    <figure data-reveal><img src="assets/img/bar-counter-640.webp" srcset="assets/img/bar-counter-640.webp 640w, assets/img/bar-counter-1200.webp 1200w" sizes="(min-width:900px) 32vw, 50vw" width="1200" height="840" loading="lazy" alt="Dining room and counter with bar stools under warm pendant lights"><figcaption>The counter</figcaption></figure>
+    <figure data-reveal><img src="assets/img/interior-night-640.webp" srcset="assets/img/interior-night-640.webp 640w, assets/img/interior-night-1200.webp 1200w" sizes="(min-width:900px) 32vw, 50vw" width="1200" height="750" loading="lazy" alt="Dining room at night with hanging plants and glass walls"><figcaption>Evenings</figcaption></figure>
+    <figure data-reveal><img src="assets/img/interior-buffet-row-640.webp" srcset="assets/img/interior-buffet-row-640.webp 640w, assets/img/interior-buffet-row-1200.webp 1200w" sizes="(min-width:900px) 32vw, 50vw" width="1200" height="1441" loading="lazy" alt="Row of brass chafing dishes along a walnut counter"><figcaption>Set for a celebration</figcaption></figure>
+    <figure data-reveal><img src="assets/img/coffee-and-cake-640.webp" srcset="assets/img/coffee-and-cake-640.webp 640w, assets/img/coffee-and-cake-1200.webp 1200w" sizes="(min-width:900px) 32vw, 50vw" width="1200" height="1200" loading="lazy" alt="Latte and cheesecake beside a laptop in a leather booth"><figcaption>Work-friendly booths</figcaption></figure>
+  </div>
+  <p class="fine" style="margin-top:18px">All photos in this gallery: MeetUp Café &amp; Bar.</p>
+</section>
+
+<!-- ============ AFTER DARK ============ -->
+<section class="dark" id="bar" aria-labelledby="dark-title">
+  <div class="dark__bg"><video muted loop playsinline preload="none" poster="assets/video/afterdark.webp" data-src="assets/video/afterdark.mp4" aria-hidden="true"></video></div>
+  <div class="dark__inner" data-reveal>
+    <p class="eyebrow">After Dark</p>
+    <h2 class="h2" id="dark-title">The bar<br><em>takes over</em></h2>
+    <p class="lede">The same room, a different mood. Lights go low, glasses come out, and the after-work crowd meets the last flight in.</p>
+    <ul class="dark__list">
+      <li><span><b>Cocktails</b>: the Palawan Sling, margaritas classic or frozen, mojitos</span></li>
+      <li><span><b>Live acoustic nights</b>: local duos and singers, usually from 7 PM</span></li>
+      <li><span><b>Cold beer &amp; wine</b>: plus bucket and bottomless promos on selected nights</span></li>
+      <li><span><b>Open until 1:30 AM</b>: and the lights stay on even during brownouts</span></li>
+    </ul>
+    <div class="btn-row">
+      <a class="btn btn--gold" href="menu.html#bar">See the Bar Menu <svg aria-hidden="true"><use href="#i-chev"/></svg></a>
+      <a class="btn btn--outline" href="https://www.facebook.com/MUCafeAndBar/" target="_blank" rel="noopener">Tonight's Events</a>
+    </div>
+    <p class="fine" style="margin-top:22px">Background: stock footage (Pexels).</p>
+  </div>
+  <div class="dark__inset"><img src="assets/img/cocktails-640.webp" srcset="assets/img/cocktails-640.webp 640w, assets/img/cocktails-1200.webp 1200w" sizes="360px" width="1200" height="750" loading="lazy" alt="Margarita and mojito with lime at MeetUp"></div>
+</section>
+
+<!-- ============ FLY-IN / FLY-OUT ============ -->
+<section class="section section--forest" id="fly" aria-labelledby="fly-title">
+  <div class="fly">
+    <div data-reveal>
+      <p class="eyebrow">Fly-in · Fly-out</p>
+      <h2 class="h2" id="fly-title">First stop.<br><em>Last call.</em></h2>
+      <p class="lede">MeetUp sits inside Mercado de San Miguel, directly across the road from the Puerto Princesa airport gate. Land and start Palawan well fed, or fit in one last proper coffee before boarding. There's a tricycle stand right at the entrance for the ride into town.</p>
+      <div class="route" data-route>
+        <span>PPS airport gate<b>Arrivals</b></span>
+        <span style="text-align:center">Across the road<b>a short walk</b></span>
+        <span>MeetUp<b>Café &amp; Bar</b></span>
+      </div>
+    </div>
+    <div class="fly__stats" data-reveal>
+      <div><b>8 AM</b><span>Open daily for breakfast and coffee</span></div>
+      <div><b>1:30 AM</b><span>Last stop for late arrivals</span></div>
+      <div><b>Free</b><span>Wi-Fi and parking for your layover</span></div>
+      <div><b>Cards</b><span>Credit and debit accepted</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ VISIT ============ -->
+<section class="section" id="visit" aria-labelledby="visit-title">
+  <div class="visit">
+    <div class="visit__map">
+      <div class="map-placeholder">Loading map…</div>
+      <iframe title="Map showing MeetUp Café & Bar across from Puerto Princesa International Airport" loading="lazy" referrerpolicy="no-referrer-when-downgrade" data-src="https://maps.google.com/maps?q=MeetUp%20Cafe%20and%20Bar%2C%20Mercado%20de%20San%20Miguel%2C%20Puerto%20Princesa&ll=9.7477012,118.747356&z=17&output=embed"></iframe>
+    </div>
+    <div data-reveal>
+      <p class="eyebrow">Visit</p>
+      <h2 class="h2" id="visit-title">Find <em>us</em></h2>
+      <p class="lede" style="margin:18px 0 26px">Mercado de San Miguel, North National Road, Brgy. San Miguel, Puerto Princesa City, Palawan, across from Puerto Princesa International Airport.</p>
+      <table class="hours" aria-label="Opening hours">
+        <tbody>
+          <tr data-day="1"><td>Monday</td><td>8:00 AM – 1:30 AM</td></tr>
+          <tr data-day="2"><td>Tuesday</td><td>8:00 AM – 1:30 AM</td></tr>
+          <tr data-day="3"><td>Wednesday</td><td>8:00 AM – 1:30 AM</td></tr>
+          <tr data-day="4"><td>Thursday</td><td>8:00 AM – 1:30 AM</td></tr>
+          <tr data-day="5"><td>Friday</td><td>8:00 AM – 1:30 AM</td></tr>
+          <tr data-day="6"><td>Saturday</td><td>8:00 AM – 1:30 AM</td></tr>
+          <tr data-day="0"><td>Sunday</td><td>8:00 AM – 1:30 AM</td></tr>
+        </tbody>
+      </table>
+      <ul class="contact-list">
+        <li><a href="tel:+639276345487"><svg aria-hidden="true"><use href="#i-phone"/></svg>0927 634 5487 · call or text to reserve</a></li>
+        <li><a href="https://m.me/MUCafeAndBar" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-msg"/></svg>Message us on Messenger</a></li>
+        <li><a href="https://www.facebook.com/MUCafeAndBar/" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-fb"/></svg>facebook.com/MUCafeAndBar</a></li>
+      </ul>
+      <div class="btn-row">
+        <a class="btn btn--gold" href="https://www.google.com/maps/dir/?api=1&destination=9.7477012,118.747356" target="_blank" rel="noopener">Get Directions <svg aria-hidden="true"><use href="#i-chev"/></svg></a>
+        <a class="btn btn--outline" href="tel:+639276345487">Reserve a Table</a>
+      </div>
+      <p class="fine" style="margin-top:22px">Breakfast 8:30–11 AM. Walk-ins always welcome. Private room and catering by enquiry. Holiday hours are posted on Facebook.</p>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="footer">
+  <div class="footer__grid">
+    <div>
+      <h4>Menu</h4>
+      <ul>
+        <li><a href="menu.html#breakfast">Breakfast</a></li>
+        <li><a href="menu.html#coffee">Coffee &amp; Drinks</a></li>
+        <li><a href="menu.html#mains">Kitchen</a></li>
+        <li><a href="menu.html#bar">The Bar</a></li>
+        <li><a href="https://bit.ly/MenuMeetUp" target="_blank" rel="noopener">Original menu (PDF)</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>Contact</h4>
+      <ul>
+        <li><a href="tel:+639276345487">0927 634 5487</a></li>
+        <li><a href="https://m.me/MUCafeAndBar" target="_blank" rel="noopener">Messenger</a></li>
+        <li><a href="https://www.google.com/maps/dir/?api=1&destination=9.7477012,118.747356" target="_blank" rel="noopener">Directions</a></li>
+        <li>Mercado de San Miguel,<br>Puerto Princesa</li>
+      </ul>
+    </div>
+    <div class="footer__logo">
+      <img src="assets/img/logo-gold.webp" width="900" height="649" loading="lazy" alt="MeetUp Café & Bar logo">
+      <p>Café by day, bar by night, steps from Puerto Princesa International Airport.</p>
+    </div>
+    <div>
+      <h4>Hours</h4>
+      <ul>
+        <li>Daily</li>
+        <li>8:00 AM – 1:30 AM</li>
+        <li>Breakfast 8:30 – 11 AM</li>
+      </ul>
+    </div>
+    <div>
+      <h4>Follow</h4>
+      <ul>
+        <li><a href="https://www.facebook.com/MUCafeAndBar/" target="_blank" rel="noopener">Facebook</a></li>
+        <li><a href="https://www.google.com/maps/search/?api=1&query=MeetUp%20Cafe%20and%20Bar%20Puerto%20Princesa" target="_blank" rel="noopener">Google reviews</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer__bottom">
+    <span>© <span data-year>2026</span> MeetUp Café &amp; Bar. All rights reserved.</span>
+    <span>Website designed &amp; developed by <a href="https://www.instagram.com/lynethlendez/" target="_blank" rel="noopener">Lendez Studio</a></span>
+    <p class="footer__credits">Food, interior and exterior photography and the menu cut-outs: MeetUp Café &amp; Bar. Motion clips (coffee pour, beans, bar pour) are stock footage from Pexels, and are labelled "Stock" where they appear. Prices from MeetUp's printed menu, VAT inclusive, subject to a 10% service charge.</p>
+  </div>
+</footer>
+
+<nav class="actionbar" aria-label="Quick actions">
+  <a href="tel:+639276345487"><svg aria-hidden="true"><use href="#i-phone"/></svg>Call</a>
+  <a href="https://www.google.com/maps/dir/?api=1&destination=9.7477012,118.747356" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-pin"/></svg>Directions</a>
+  <a href="menu.html"><svg aria-hidden="true"><use href="#i-menu"/></svg>Menu</a>
+  <a href="https://m.me/MUCafeAndBar" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-msg"/></svg>Messenger</a>
+</nav>
+</body>
+</html>
